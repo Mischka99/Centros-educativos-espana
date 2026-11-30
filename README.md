@@ -12,7 +12,9 @@ El repositorio incluye:
 
 ## Descargar y usar (Windows)
 
-Descarga uno de estos dos archivos de la [última versión](https://github.com/Mischka99/Centros-educativos-espana/releases/latest). Funcionan en Windows 10 y 11 de 64 bits, y no hace falta instalar Python ni nada más.
+**La forma más fácil: [Centros educativos en la Microsoft Store](https://apps.microsoft.com/detail/9PJX3M3FXNNZ).** Pulsa «Obtener» y se instala y se actualiza solo. Va firmado por Microsoft, así que Windows no lo bloquea.
+
+También puedes descargar uno de estos dos archivos de la [última versión](https://github.com/Mischka99/Centros-educativos-espana/releases/latest). Funcionan en Windows 10 y 11 de 64 bits, y no hace falta instalar Python ni nada más.
 
 **Instalador: `CentrosEducativos.msi`**
 
@@ -86,7 +88,7 @@ El Control inteligente de aplicaciones de Windows 11 bloquea los `.bat` y `.lnk`
 - «Centros educativos.exe» es el `pythonw.exe` oficial con otro nombre. [`windows/sitecustomize.py`](windows/sitecustomize.py) arranca el programa.
 - No hay ningún `.bat`, y el acceso directo se crea con la API de Windows.
 - El instalador `.msi` no tiene acciones personalizadas: lo ejecuta Windows Installer, de Microsoft. Lo único sin firmar es el propio `.msi`.
-- La versión de la Microsoft Store, en preparación, la firma Microsoft al publicarla. Cómo se publica: [`windows/TIENDA.md`](windows/TIENDA.md).
+- La versión de la [Microsoft Store](https://apps.microsoft.com/detail/9PJX3M3FXNNZ) la firma Microsoft. Cómo se publica: [`windows/TIENDA.md`](windows/TIENDA.md).
 
 GitHub Actions compila el zip, el `.msi` y el paquete de la Microsoft Store a partir de los archivos oficiales de python.org, y los prueba en Windows. Cómo se montan: [`windows/README.md`](windows/README.md).
 
